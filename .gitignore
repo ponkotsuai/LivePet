@@ -1,0 +1,11 @@
+.next/
+node_modules/
+.env
+.env*.local
+dist/
+coverage/
+.runtime/
+outputs/
+deliverables/
+*.tsbuildinfo
+next-env.d.ts
